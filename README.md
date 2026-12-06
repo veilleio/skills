@@ -4,6 +4,14 @@ Agent skills for the Veille email and VAT validation API, the hosted MCP server,
 
 Compatible with Claude Code, Cursor, Cline, Codex, Windsurf, Gemini, GitHub Copilot, Roo, Goose, Antigravity, and [50+ other agents](https://skills.sh) via the open [`skills`](https://www.npmjs.com/package/skills) CLI.
 
+## Install in OpenClaw
+
+```bash
+openclaw plugins install clawhub:@veille/veille
+```
+
+The plugin adds the Veille connector (`https://mcp.veille.io/`) and the skills below. On first use, sign in to Veille with the **Sign in** button OpenClaw shows in a direct chat, or run `openclaw mcp login veille` while the Gateway runs.
+
 ## Install
 
 Pick the flow that matches what you're shipping:
